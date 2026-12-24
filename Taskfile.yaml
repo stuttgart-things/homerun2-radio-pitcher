@@ -429,5 +429,5 @@ tasks:
         run-test-with-redis \
         --source {{ .SOURCE_CODE_DIR }} \
         --test-path=. \
-        --go-Version=1.26.11 \
+        --go-Version=1.26.12 \
         --progress plain -vv
