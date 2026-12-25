@@ -1,3 +1,10 @@
+## [0.21.4](https://github.com/stuttgart-things/homerun2-radio-pitcher/compare/v0.21.3...v0.21.4) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update Go to 1.26.12 and golang.org/x/net to v0.64.0 for five CVEs ([#83](https://github.com/stuttgart-things/homerun2-radio-pitcher/issues/83)) ([2eb90a4](https://github.com/stuttgart-things/homerun2-radio-pitcher/commit/2eb90a4b97c4f8fde331a96dab67206d72ccd43a))
+
 ## [0.21.3](https://github.com/stuttgart-things/homerun2-radio-pitcher/compare/v0.21.2...v0.21.3) (2026-11-25)
 
 
