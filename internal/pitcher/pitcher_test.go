@@ -32,7 +32,7 @@ func TestWriter(t *testing.T) {
 func TestRedisIntegration(t *testing.T) {
 	addr := os.Getenv("REDIS_ADDR")
 	if addr == "" {
-		t.Skip("REDIS_ADDR not set; run through `dagger call -m dagger test --src .`")
+		t.Skip("REDIS_ADDR not set; run through `dagger call test --src .`")
 	}
 	port := os.Getenv("REDIS_PORT")
 	if port == "" {

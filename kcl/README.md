@@ -6,7 +6,7 @@ Renders a Deployment (one replica, `Recreate`), the ConfigMap with
 ClusterRole for in-cluster sources.
 
 ```bash
-dagger call -m github.com/stuttgart-things/dagger/kcl@v0.82.0 run \
+dagger call -m github.com/stuttgart-things/dagger/kcl@v1.1.0 run \
   --source kcl --parameters-file tests/kcl-deploy-profile.yaml \
   export --path /tmp/radio.yaml
 
