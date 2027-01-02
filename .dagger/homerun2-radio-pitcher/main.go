@@ -7,14 +7,14 @@ package main
 
 import (
 	"context"
-	"dagger/dagger/internal/dagger"
+	"dagger/homerun2-radio-pitcher/internal/dagger"
 	"fmt"
 )
 
-type Dagger struct{}
+type Homerun2RadioPitcher struct{}
 
 // Lint runs golangci-lint on the source code
-func (m *Dagger) Lint(
+func (m *Homerun2RadioPitcher) Lint(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -33,7 +33,7 @@ func (m *Dagger) Lint(
 //
 // Report-only by default (failOnVuln=false) so it can be adopted without
 // breaking the build; set failOnVuln=true to turn it into a gate.
-func (m *Dagger) Govulncheck(
+func (m *Homerun2RadioPitcher) Govulncheck(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -77,7 +77,7 @@ exit 0
 // Test runs the Go test suite with redis-stack bound. REDIS_ADDR switches on
 // the integration test in internal/pitcher, which pitches into a stream and
 // reads the message back. The call fails when the suite fails.
-func (m *Dagger) Test(
+func (m *Homerun2RadioPitcher) Test(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -106,7 +106,7 @@ func (m *Dagger) Test(
 }
 
 // Build compiles the Go binary
-func (m *Dagger) Build(
+func (m *Homerun2RadioPitcher) Build(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -136,7 +136,7 @@ func (m *Dagger) Build(
 }
 
 // BuildImage builds a container image using ko and optionally pushes it
-func (m *Dagger) BuildImage(
+func (m *Homerun2RadioPitcher) BuildImage(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -153,7 +153,7 @@ func (m *Dagger) BuildImage(
 }
 
 // ScanImage scans a container image for vulnerabilities using Trivy
-func (m *Dagger) ScanImage(
+func (m *Homerun2RadioPitcher) ScanImage(
 	ctx context.Context,
 	imageRef string,
 	// +optional
@@ -168,7 +168,7 @@ func (m *Dagger) ScanImage(
 // BuildAndTestBinary builds the binary and runs it against redis-stack: the
 // service starts, answers /health and /ready, and `once time-check` puts a
 // message on the ambient stream.
-func (m *Dagger) BuildAndTestBinary(
+func (m *Homerun2RadioPitcher) BuildAndTestBinary(
 	ctx context.Context,
 	source *dagger.Directory,
 	// +optional

@@ -7,7 +7,7 @@
 *.dll
 *.so
 *.dylib
-homerun2-radio-pitcher
+/homerun2-radio-pitcher
 
 # Test binary, built with `go test -c`
 *.test

@@ -4,6 +4,35 @@
     "config:recommended"
   ],
   "ignorePaths": [
-    "dagger/go.mod"
+    ".dagger/**"
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "stuttgart-things/dagger module pins in Taskfile.yaml and the workflows (github.com/stuttgart-things/dagger/<module>@vX.Y.Z). The monorepo is released as one version, so every pin tracks its releases.",
+      "managerFilePatterns": [
+        "/^Taskfile\\.ya?ml$/",
+        "/^\\.github/workflows/[^/]+\\.ya?ml$/"
+      ],
+      "matchStrings": [
+        "github\\.com/stuttgart-things/dagger/[a-z0-9-]+@(?<currentValue>v\\d+\\.\\d+\\.\\d+)"
+      ],
+      "depNameTemplate": "stuttgart-things/dagger",
+      "datasourceTemplate": "github-releases",
+      "versioningTemplate": "semver"
+    },
+    {
+      "customType": "regex",
+      "description": "stuttgart-things/blueprints module pins in Taskfile.yaml (github.com/stuttgart-things/blueprints/<module>@vX.Y.Z).",
+      "managerFilePatterns": [
+        "/^Taskfile\\.ya?ml$/"
+      ],
+      "matchStrings": [
+        "github\\.com/stuttgart-things/blueprints/[a-z0-9-]+@(?<currentValue>v\\d+\\.\\d+\\.\\d+)"
+      ],
+      "depNameTemplate": "stuttgart-things/blueprints",
+      "datasourceTemplate": "github-releases",
+      "versioningTemplate": "semver"
+    }
   ]
 }

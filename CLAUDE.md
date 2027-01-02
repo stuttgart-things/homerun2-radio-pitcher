@@ -65,7 +65,7 @@ on a free panel. Concept: stuttgart-things/homerun-library#146.
 - `kcl/`: Deployment, ConfigMap (schedule + sources), optional Redis Secret,
   optional ClusterRole for in-cluster sources; profile in
   `tests/kcl-deploy-profile.yaml`
-- `dagger/`: lint, govulncheck, test (with redis-stack), build-and-test-binary,
+- `.dagger/homerun2-radio-pitcher/`: lint, govulncheck, test (with redis-stack), build-and-test-binary,
   ko build, trivy
 
 ## Adding a segment
